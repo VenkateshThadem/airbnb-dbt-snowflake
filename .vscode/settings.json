@@ -1,0 +1,15 @@
+{
+    "git.ignoreLimitWarning": true,
+    "dbt.perspectiveTheme": "Pro Dark",
+    "python.defaultInterpreterPath": "C:\\Users\\vthadem\\.venvs\\aws_dbt_snowflake\\Scripts\\python.exe",
+    "dbt.dbtPythonPathOverride": "C:\\Users\\vthadem\\.venvs\\aws_dbt_snowflake\\Scripts\\python.exe",
+    "editor.inlineSuggest.enabled": false,
+    "editor.quickSuggestions": {
+        "other": "off",
+        "comments": "off",
+        "strings": "off"
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.parameterHints.enabled": false,
+    "editor.acceptSuggestionOnEnter": "off"
+}

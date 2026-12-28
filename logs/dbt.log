@@ -1,0 +1,195 @@
+[0m16:26:42.320191 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D0969DF9E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D0969DEAB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D0969DEFF0>]}
+
+
+============================== 16:26:42.345738 | a9ef6704-8ee4-4866-9e25-f4e5897205b8 ==============================
+[0m16:26:42.345738 [info ] [MainThread]: Running with dbt=1.12.8
+[0m16:26:42.348002 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\vthadem\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init', 'log_path': 'logs'}
+[0m16:26:43.171246 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\vthadem\.dbt
+[0m16:28:06.726554 [debug] [MainThread]: Starter project path: C:\Users\vthadem\OneDrive - DXC Production\Personal_file\DBT_snowflake\.venv\Lib\site-packages\dbt\include\starter_project
+[0m16:28:06.827121 [info ] [MainThread]: Setting up your profile.
+[0m16:28:16.543415 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:28:16.544415 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:28:16.545924 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:36:54.298988 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000186E2A7B680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000186E41C36E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000186E2A10D70>]}
+
+
+============================== 16:36:54.305592 | aa9d6e2e-5a8d-4802-aaa2-43a2a8c94a4c ==============================
+[0m16:36:54.305592 [info ] [MainThread]: Running with dbt=1.12.8
+[0m16:36:54.306627 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\vthadem\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init', 'log_path': 'logs'}
+[0m16:37:24.418451 [info ] [MainThread]: A project called aws_dbt_snowflake_project already exists here.
+[0m16:37:24.420533 [debug] [MainThread]: Command `dbt init` succeeded at 16:37:24.419394 after 30.40 seconds
+[0m16:37:24.420533 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000186E22CBA70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000186E4457740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000186DEF2A150>]}
+[0m16:37:24.420533 [debug] [MainThread]: Flushing usage events
+[0m16:37:27.069387 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:43:26.590360 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027969013DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027969013E30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279690125A0>]}
+
+
+============================== 16:43:26.599956 | f6a0ee06-655a-478c-9a55-d821987b9b2d ==============================
+[0m16:43:26.599956 [info ] [MainThread]: Running with dbt=1.12.8
+[0m16:43:26.600989 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\vthadem\\.dbt', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m16:43:26.722722 [info ] [MainThread]: dbt version: 1.12.8
+[0m16:43:26.724731 [info ] [MainThread]: python version: 3.12.10
+[0m16:43:26.724731 [info ] [MainThread]: python path: C:\Users\vthadem\OneDrive - DXC Production\Personal_file\DBT_snowflake\.venv\Scripts\python.exe
+[0m16:43:26.725732 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m16:43:26.726864 [info ] [MainThread]: Using profiles dir at C:\Users\vthadem\.dbt
+[0m16:43:26.728379 [info ] [MainThread]: Using profiles.yml file at C:\Users\vthadem\.dbt\profiles.yml
+[0m16:43:26.729887 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\vthadem\OneDrive - DXC Production\Personal_file\DBT_snowflake\dbt_project.yml
+[0m16:43:26.729887 [info ] [MainThread]: Configuration:
+[0m16:43:26.731393 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m16:43:26.732820 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m16:43:26.733829 [info ] [MainThread]: Required dependencies:
+[0m16:43:26.733829 [debug] [MainThread]: Executing "git --help"
+[0m16:43:27.022677 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:43:27.023903 [debug] [MainThread]: STDERR: "b''"
+[0m16:43:27.023903 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:43:27.024902 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m16:43:27.024902 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m16:43:27.026263 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\vthadem\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m16:43:27.026263 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\vthadem\OneDrive - DXC Production\Personal_file\DBT_snowflake\dbt_project.yml> not found
+
+[0m16:43:27.028777 [debug] [MainThread]: Command `dbt debug` failed at 16:43:27.027767 after 0.77 seconds
+[0m16:43:27.028777 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027965549FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027969B72360>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279672674A0>]}
+[0m16:43:27.030337 [debug] [MainThread]: Flushing usage events
+[0m16:43:29.283929 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:45:15.140255 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015E73478FE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015E7099B440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015E7099BA10>]}
+
+
+============================== 16:45:15.148311 | 02859f83-b625-44aa-9955-9385cc6818e3 ==============================
+[0m16:45:15.148311 [info ] [MainThread]: Running with dbt=1.12.8
+[0m16:45:15.149818 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\vthadem\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m16:45:53.455937 [debug] [MainThread]: Starter project path: C:\Users\vthadem\OneDrive - DXC Production\Personal_file\DBT_snowflake\.venv\Lib\site-packages\dbt\include\starter_project
+[0m16:45:53.526854 [info ] [MainThread]: Setting up your profile.
+[0m16:45:58.687874 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:45:58.689880 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:45:58.689880 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:50:34.115374 [info ] [MainThread]: Profile aws_dbt_snowflake_project written to C:\Users\vthadem\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m16:50:34.124981 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m16:50:34.127516 [info ] [MainThread]: dbt version: 1.12.8
+[0m16:50:34.129723 [info ] [MainThread]: python version: 3.12.10
+[0m16:50:34.130726 [info ] [MainThread]: python path: C:\Users\vthadem\OneDrive - DXC Production\Personal_file\DBT_snowflake\.venv\Scripts\python.exe
+[0m16:50:34.132235 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m16:50:34.241050 [info ] [MainThread]: Using profiles dir at C:\Users\vthadem\.dbt
+[0m16:50:34.243104 [info ] [MainThread]: Using profiles.yml file at C:\Users\vthadem\.dbt\profiles.yml
+[0m16:50:34.244630 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\vthadem\OneDrive - DXC Production\Personal_file\DBT_snowflake\aws_dbt_snowflake_project\dbt_project.yml
+[0m16:50:34.261180 [info ] [MainThread]: adapter type: snowflake
+[0m16:50:34.263742 [info ] [MainThread]: adapter version: 1.12.6
+[0m16:50:34.519425 [info ] [MainThread]: Configuration:
+[0m16:50:34.521461 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m16:50:34.522459 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m16:50:34.522459 [info ] [MainThread]: Required dependencies:
+[0m16:50:34.523459 [debug] [MainThread]: Executing "git --help"
+[0m16:50:34.779704 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:50:34.781725 [debug] [MainThread]: STDERR: "b''"
+[0m16:50:34.782917 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:50:34.783301 [info ] [MainThread]: Connection:
+[0m16:50:34.783931 [info ] [MainThread]:   account: ONXXBYQ-AU44022
+[0m16:50:34.784437 [info ] [MainThread]:   user: vthadem
+[0m16:50:34.784437 [info ] [MainThread]:   database: AIRBNB
+[0m16:50:34.785442 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m16:50:34.785948 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m16:50:34.785948 [info ] [MainThread]:   schema: dbt_schema
+[0m16:50:34.785948 [info ] [MainThread]:   authenticator: None
+[0m16:50:34.787453 [info ] [MainThread]:   oauth_client_id: None
+[0m16:50:34.787453 [info ] [MainThread]:   query_tag: None
+[0m16:50:34.787453 [info ] [MainThread]:   client_session_keep_alive: False
+[0m16:50:34.788462 [info ] [MainThread]:   host: None
+[0m16:50:34.788462 [info ] [MainThread]:   port: None
+[0m16:50:34.789466 [info ] [MainThread]:   proxy_host: None
+[0m16:50:34.789466 [info ] [MainThread]:   proxy_port: None
+[0m16:50:34.790465 [info ] [MainThread]:   protocol: None
+[0m16:50:34.790465 [info ] [MainThread]:   connect_retries: 1
+[0m16:50:34.791458 [info ] [MainThread]:   connect_timeout: None
+[0m16:50:34.791458 [info ] [MainThread]:   retry_on_database_errors: False
+[0m16:50:34.791458 [info ] [MainThread]:   retry_all: False
+[0m16:50:34.792720 [info ] [MainThread]:   insecure_mode: False
+[0m16:50:34.792720 [info ] [MainThread]:   revocation_check_mode: None
+[0m16:50:34.793589 [info ] [MainThread]:   reuse_connections: True
+[0m16:50:34.793589 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m16:50:34.793589 [info ] [MainThread]:   workload_identity_provider: None
+[0m16:50:34.795107 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m16:50:34.795107 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m16:50:34.796113 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m16:50:36.450233 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m16:50:36.483146 [debug] [MainThread]: Using snowflake connection "debug"
+[0m16:50:36.484341 [debug] [MainThread]: On debug: select 1 as id
+[0m16:50:36.485348 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:50:39.330509 [debug] [MainThread]: SQL status: SUCCESS 1 in 2.845 seconds
+[0m16:50:39.334827 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m16:50:39.336242 [info ] [MainThread]: [32mAll checks passed![0m
+[0m16:50:39.336242 [info ] [MainThread]: Your new dbt project "aws_dbt_snowflake_project" was created!
+Initialized new project in C:\Users\vthadem\OneDrive - DXC Production\Personal_file\DBT_snowflake\aws_dbt_snowflake_project\aws_dbt_snowflake_project
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:50:39.338758 [debug] [MainThread]: Command `dbt init` succeeded at 16:50:39.338758 after 324.41 seconds
+[0m16:50:39.339758 [debug] [MainThread]: Connection 'debug' was left open.
+[0m16:50:39.339758 [debug] [MainThread]: On debug: Close
+[0m16:50:39.596617 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015E75868EF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015E758690D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015E734BE630>]}
+[0m16:50:39.598126 [debug] [MainThread]: Flushing usage events
+[0m16:50:42.262090 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:48:59.357930 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000212FF3DFA40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000212FC222060>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000212FA2E6B40>]}
+
+
+============================== 09:48:59.366911 | 9226b453-e6c2-42f6-aa77-252597e59006 ==============================
+[0m09:48:59.366911 [info ] [MainThread]: Running with dbt=1.12.8
+[0m09:48:59.368119 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\vthadem\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt run --select models/demo', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m09:48:59.369119 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\vthadem\OneDrive - DXC Production\Personal_file\DBT_snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m09:48:59.370125 [debug] [MainThread]: Command `dbt run` failed at 09:48:59.370125 after 0.28 seconds
+[0m09:48:59.370125 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000212FA2E6B40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000212FC222060>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000212FF12E9F0>]}
+[0m09:48:59.371121 [debug] [MainThread]: Flushing usage events
+[0m09:49:01.299088 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:32:17.797778 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F7F96DD00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F81921F40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F843C4DA0>]}
+
+
+============================== 02:32:17.938926 | d0da14f8-4c95-4eb7-bc1f-91e0d7b0f72b ==============================
+[0m02:32:17.938926 [info ] [MainThread]: Running with dbt=1.12.8
+[0m02:32:17.939924 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\vthadem\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt show -s silver_bookings --limit 5', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m02:32:17.940924 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\vthadem\OneDrive - DXC Production\Personal_file\DBT_snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m02:32:17.942465 [debug] [MainThread]: Command `dbt show` failed at 02:32:17.942465 after 0.43 seconds
+[0m02:32:17.943464 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F848DCB00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F810FB7A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F8605FFE0>]}
+[0m02:32:17.943968 [debug] [MainThread]: Flushing usage events
+[0m02:32:20.854586 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:18:23.172538 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D2C29E19A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D2C459EED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D2C459CA40>]}
+
+
+============================== 02:18:23.200526 | d62a9e68-43fd-4206-9265-c1e4485a321f ==============================
+[0m02:18:23.200526 [info ] [MainThread]: Running with dbt=1.12.8
+[0m02:18:23.202534 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\vthadem\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt clean', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m02:18:23.202534 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\vthadem\OneDrive - DXC Production\Personal_file\DBT_snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m02:18:23.205548 [debug] [MainThread]: Command `dbt clean` failed at 02:18:23.205548 after 0.38 seconds
+[0m02:18:23.205548 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D2C29E19A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D2C86E3E60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D2C459EED0>]}
+[0m02:18:23.205548 [debug] [MainThread]: Flushing usage events
+[0m02:18:25.811223 [debug] [MainThread]: An error was encountered while trying to flush usage events

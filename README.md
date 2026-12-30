@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # AWS dbt Snowflake — Airbnb Analytics Pipeline
 
 An end-to-end **Medallion Architecture (Bronze → Silver → Gold)** ELT project built with **dbt Core** and **Snowflake** on Airbnb data (`bookings`, `listings`, and `hosts`). It includes incremental silver models, reusable Jinja macros, metadata-driven SQL generation for the One Big Table (`obt`) and Fact table (`fact`), ephemeral staging views, and **SCD Type 2 snapshots** for dimension history tracking.
@@ -321,4 +321,4 @@ dbt snapshot --no-partial-parse
 =======
 # airbnb-dbt-snowflake
 End-to-end Airbnb ELT pipeline using dbt Core and Snowflake with a Medallion architecture (Bronze, Silver, Gold), incremental models, SCD Type 2 snapshots, and reusable Jinja macros.
->>>>>>> c5d862065021344bbd413725bc6f3f0e10f6f686
+
